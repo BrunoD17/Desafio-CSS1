@@ -1,0 +1,156 @@
+* {
+    font-family: 'Montserrat', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    margin-top: 47px;
+    margin-left: 42px;
+    margin-bottom: 178px;
+
+}
+
+.links {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 100%;
+    color: #17233D;
+    text-decoration-line: none;
+    letter-spacing: 0.88px;
+    align-items: center;
+    cursor: pointer;
+    margin-right: 32px;
+
+
+}
+
+.button-header {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 100%;
+    color: #ffffff;
+    letter-spacing: 0.88px;
+    background-color: #6FBF44;
+    border: 1px solid #4CB538;
+    width: 124px;
+    height: 51px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+section {
+    display: inline-block;
+    margin-left: 84px;
+}
+
+.img-logo {
+    display: inline-block;
+    width: 595.18px;
+    height: 500px;
+    margin-left: 121px;
+}
+
+h1 {
+    font-size: 62px;
+    width: 592px;
+    font-weight: 800;
+    line-height: 82px;
+    color: #161A49;
+    letter-spacing: 0.6px;
+}
+
+p {
+    width: 493px;
+    margin-top: 47px;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 33px;
+    letter-spacing: 0.5px;
+    color: #4B505A;
+}
+
+.button-main {
+    margin-top: 55px;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 100%;
+    letter-spacing: 1px;
+    color: #6FBF44;
+    background-color: #ffffff;
+    border: none;
+    cursor: pointer;
+
+}
+
+.button-header:hover {
+    opacity: 0.5;
+}
+.button-main:hover{opacity: 0.5;}
+
+@media screen and (max-width: 900px) {
+    .links {
+        display: none;
+    }
+
+    main {
+        width: 100%;
+    }
+
+    .button-header {
+        width: 91px;
+        display: block;
+        height: 31px;
+        font-size: 12px;
+        position: absolute;
+        top: 17px;
+        right: 15px;
+
+
+
+    }
+
+
+    header {
+        width: 100%;
+    }
+
+    .img-logo {
+        position: static;
+        display: block;
+        max-width: 80%;
+        margin: 30px auto;
+    }
+
+    section {
+        display: block;
+        width: 100%;
+        height: auto;
+        margin: auto auto;
+    }
+
+    h1 {
+        width: auto;
+        margin: 0 auto;
+        font-size: 30px;
+        line-height: 30px;
+        text-align: center;
+    }
+
+    p {
+        width: auto;
+        margin: 29px auto 26px auto;
+        text-align: center;
+    }
+
+    .button-main {
+        width: auto;
+        display: block;
+        margin: 0 auto
+    }
+
+
+
+}
